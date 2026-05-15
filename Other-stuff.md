@@ -1,0 +1,18 @@
+## minor notes
+
+### adapt library
+
+### make Foreign relations cool
+
+### allow for KPD splinters to join leftist SPD or SAPD
+
+### allow for USPD revival instead of SAPD formation
+
+
+## achievement ideas
+
+### USPD only government
+
+### für Thälmann, Hitler, Papen
+
+### Rosenfeld prussia-leader, Liebknecht chancellor, Ledebour president
