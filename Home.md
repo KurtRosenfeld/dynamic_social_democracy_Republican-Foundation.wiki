@@ -23,8 +23,8 @@
 
 ### elections abroad
 - Austria 1930
-- UK
-- Belgium
+- UK 1929
+- Belgium 1932
 - USA
 
 ### political map of Europe
