@@ -9,6 +9,12 @@
 - include possible DDP or KPD cooperation for first round
 - make Hindenburg win most likely
 
+### Stresemann Cabinet and 1923 content
+- Hitler-Ludendorff-Putsch
+- German October
+- Hyperinflation
+- Reichsexekution
+
 ### finish initial maps
 - add tooltip with little information window and state flags
 
@@ -21,9 +27,12 @@
 - Belgium
 - USA
 
+### political map of Europe
+
 ### Revolution Content
 - Far-Left-Tab
 - General Strike
+- map of marxist parties
 
 ### Reichsrat
 - a majority of seats can be used to veto legislation
@@ -32,4 +41,9 @@
 # Far in the future
 
 ### Spanish Civil war
+- prevent easily if in government
+- end easily with some aid
+- Mussolini isolation
+
+### Socdem Eu
 
