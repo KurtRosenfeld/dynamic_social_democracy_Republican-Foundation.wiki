@@ -8,6 +8,8 @@
 
 ### allow for USPD revival instead of SAPD formation
 
+### create Reichsliste and Bürgerliste for local elections
+
 
 ## achievement ideas
 
