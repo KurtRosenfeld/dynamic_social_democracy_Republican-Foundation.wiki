@@ -17,4 +17,4 @@
 
 ### für Thälmann, Hitler, Papen
 
-### Rosenfeld prussia-leader, Liebknecht chancellor, Ledebour president
+### Rosenfeld prussia-leader, Liebknecht chancellor, Ledebour president (Zwischen den Fronten)?
