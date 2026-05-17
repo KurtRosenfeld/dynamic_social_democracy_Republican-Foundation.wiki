@@ -18,3 +18,5 @@
 ### für Thälmann, Hitler, Papen
 
 ### Rosenfeld prussia-leader, Liebknecht chancellor, Ledebour president (Zwischen den Fronten)?
+
+### DNVP coalition in 1923 (Wo ist der Kaiser?)
