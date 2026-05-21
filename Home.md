@@ -26,6 +26,8 @@
 - UK 1929
 - Belgium 1932
 - USA
+- Poland
+- Czechoslovakia
 
 ### political map of Europe
 
