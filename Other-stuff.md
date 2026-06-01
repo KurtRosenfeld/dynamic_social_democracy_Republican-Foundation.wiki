@@ -21,6 +21,12 @@
 
 ### DNVP coalition in 1923 (Wo ist der Kaiser?)
 
+### Stalin hat nichts falsch gemacht (The KPD's interior divisions break down because everything is fine in the USSR)
+
+### Determinismus (everything happens according to history)
+
+### Schmidt regelt das schon (Robert Schmidt occupies all ministries he can)
+
 
 
 
