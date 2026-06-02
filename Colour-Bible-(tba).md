@@ -1,5 +1,38 @@
-Parties and politicians
+## Parties
+KAPD
+LENINBUND
+KPD
+KPO
+SAPD
+USPD
+SPD
+ASPD
+CSP
+RDP
+DDP
+Z
+BVP
+BB
+DHP
+WP
+DVP
+VRP
+KVP
+CSVD
+CNBL
+LB
+DNVP
+DNF
+DVFB
+NSDAP
 
 Countries
+
+USA
+UK
+FRANCE
+BELGIUM
+NETHERLANDS
+...
 
 Concepts (like socialism and liberalism)
