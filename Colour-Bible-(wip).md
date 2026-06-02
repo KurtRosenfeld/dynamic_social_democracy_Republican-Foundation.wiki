@@ -27,6 +27,10 @@
 - DVFB
 - NSDAP
 
+- Bürgerliste
+- Reichsliste
+- DNEF
+
 ## Countries
 
 - USA
