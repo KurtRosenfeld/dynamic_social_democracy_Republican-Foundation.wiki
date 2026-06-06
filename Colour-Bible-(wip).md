@@ -1,31 +1,31 @@
 ## Parties
-- KAPD
-- LENINBUND
-- KPD
-- KPO
-- SB
-- SAPD
-- USPD
-- SPD
-- ASPD
+- KAPD: #3A0000
+- LENINBUND: #D00B0B
+- KPD: #700000
+- KPO:#C43988
+- SB: #B4143D
+- SAPD: #9B0000
+- USPD: #D47B9B
+- SPD: #c10000
+- ASPD: #fe9e00
 - CSP
 - RDP
-- DDP
-- Z
-- BVP
-- BB
-- DHP
+- DDP: #D3C24D
+- Z: #000000
+- BVP: #A2D8E0
+- BB: 
+- DHP:
 - WP
-- DVP
+- DVP: #C0A054
 - VRP
 - KVP
 - CSVD
 - CNBL
 - LB
-- DNVP
-- DNF
-- DVFB
-- NSDAP
+- DNVP: #3E88B3
+- DNF: #003755
+- DVFB: #3D3D3D
+- NSDAP/ NSFB: #7A3C00
 
 - Bürgerliste
 - Reichsliste
