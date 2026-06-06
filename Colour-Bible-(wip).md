@@ -27,7 +27,8 @@
 - DVFB: #3D3D3D
 - NSDAP/ NSFB: #7A3C00
 
-- I: 
+- Others: 
+- I: #808080
 - Bürgerliste
 - Reichsliste
 - DNEF
