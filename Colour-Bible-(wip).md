@@ -6,7 +6,7 @@
 - SB: #B4143D
 - SAPD: #9B0000
 - USPD: #D47B9B
-- SPD: #c10000
+- SPD: #c00000
 - ASPD: #fe9e00
 - CSP
 - RDP
@@ -27,6 +27,7 @@
 - DVFB: #3D3D3D
 - NSDAP/ NSFB: #7A3C00
 
+- I: 
 - Bürgerliste
 - Reichsliste
 - DNEF
