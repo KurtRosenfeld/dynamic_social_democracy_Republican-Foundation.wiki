@@ -16,7 +16,7 @@
 - BB: 
 - DHP:
 - WP
-- DVP: #C0A054
+- DVP: #D5AC27
 - VRP
 - KVP
 - CSVD
