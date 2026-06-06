@@ -11,6 +11,8 @@
 - CSP
 - RDP
 - DDP: #D3C24D
+- DBP:
+- DHP: #ADE06E
 - Z: #000000
 - BVP: #A2D8E0
 - BB: 
