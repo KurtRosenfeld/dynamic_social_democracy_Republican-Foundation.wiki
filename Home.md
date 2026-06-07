@@ -39,6 +39,11 @@
 ### Reichsrat
 - a majority of seats can be used to veto legislation
 
+### Music Update
+- more lefty music for left/ united front path
+- apolitical music for reformist during Golden Twenties
+- communist satire music for beyond reformist music (cutting welfare, very friendly relations with DVP, ...)
+
 
 # Far in the future
 
