@@ -44,6 +44,10 @@
 - apolitical music for reformist during Golden Twenties
 - communist satire music for beyond reformist music (cutting welfare, very friendly relations with DVP, ...)
 
+### Colour settings
+- allow players to choose if they want parties to change colours
+- give options for constant colour choice
+
 
 # Far in the future
 
