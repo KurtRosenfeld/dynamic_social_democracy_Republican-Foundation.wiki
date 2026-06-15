@@ -5,7 +5,7 @@
 - KPO:#C43988
 - SB: #B4143D
 - SAPD: #9B0000
-- USPD: #D47B9B // alternative: #B3133A??
+- USPD: #D47B9B // alternative: #B3133A?? // #AE89C9 // #AA0000
 - SPD: #c00000
 - ASPD: #fe9e00
 - CSP
