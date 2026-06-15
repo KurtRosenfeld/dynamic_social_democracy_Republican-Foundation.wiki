@@ -31,6 +31,12 @@
 
 ### Diverse Demokratie (a different type of coalition rules in every Land)
 
+### Almàn-Kabinett (every minister has a generic German name)
+
+### Die Partei des Marxismus (the KPO has joined into the SPD and the KPD is not represented in the Reichstag)
+
+### Ewige Prinzipien (The SPD has never joined a coalition with the DVP, never agreed to austerity, never tolerated Cuno and never fell below 50% worker support)
+
 
 # gg
 
