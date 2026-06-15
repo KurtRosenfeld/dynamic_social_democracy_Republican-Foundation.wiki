@@ -14,6 +14,7 @@
 - German October
 - Hyperinflation
 - Reichsexekution
+- Rheinisch Republic
 
 ### finish initial maps
 - add tooltip with little information window and state flags
