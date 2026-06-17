@@ -2,6 +2,8 @@
 
 ### adapt library
 
+### add Hans Vogel as NeoRev
+
 ### make Foreign relations cool
 
 ### allow for KPD splinters to join leftist SPD or SAPD
