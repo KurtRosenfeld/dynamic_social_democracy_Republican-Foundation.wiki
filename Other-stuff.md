@@ -39,6 +39,7 @@
 
 ### Ewige Prinzipien (The SPD has never joined a coalition with the DVP, never agreed to austerity, never tolerated Cuno and never fell below 50% worker support)
 
+### Sozialdemokraten (Have very friendly relations with the Nordics)
 
 # gg
 
