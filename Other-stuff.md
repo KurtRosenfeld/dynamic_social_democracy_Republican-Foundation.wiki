@@ -49,3 +49,15 @@ if (year <= 1923) {
 if (Q.rathenau_dead) Q.inflation += 1;
 if (Q.ruhr_occupied) Q.inflation += 1;
 }
+
+ // updating media
+
+Q.anarchist_media = Math.round((Q.anarchist_media/total_media)*100);
+Q.communist_media = Math.round((Q.communist_media/total_media)*100);
+Q.socdem_media = Math.round((Q.socdem_media/total_media)*100);
+Q.catholic_media = Math.round((Q.catholic_media/total_media)*100);
+Q.liberal_media = Math.round((Q.liberal_media/total_media)*100);
+Q.conservative_media = Math.round((Q.conservative_media/total_media)*100);
+Q.monarchist_media = Math.round((Q.monarchist_media/total_media)*100);
+Q.volkisch_media = Math.round((Q.volkisch_media/total_media)*100);
+
