@@ -44,6 +44,8 @@
 # gg
 
 
+This is the post_event.scene stuff that doesn't work...
+
 // hyperinflation
 if (year <= 1923) {
 if (Q.rathenau_dead) Q.inflation += 1;
@@ -61,3 +63,19 @@ Q.conservative_media = Math.round((Q.conservative_media/total_media)*100);
 Q.monarchist_media = Math.round((Q.monarchist_media/total_media)*100);
 Q.volkisch_media = Math.round((Q.volkisch_media/total_media)*100);
 
+// leader update
+
+if (Q.spd_party_leader_3 == "vacant" && spd_party_leaders_n >= 3) {
+    spd_party_leaders_n -= 1;
+}
+
+if (Q.spd_party_leader_2 == "vacant" && spd_party_leaders_n >= 2) {
+    spd_party_leaders_n -= 1;
+    Q.spd_party_leader_2 = Q.spd_party_leader_3;
+    Q.spd_party_leader_3 = "vacant";
+}
+
+if (Q.spd_party_leader_1 == "vacant" && spd_party_leaders_n >= 1) {
+    spd_party_leaders_n -= 1;
+    Q.spd_party_leader_1 = Q.spd_party_leader_2;
+    Q.spd_party_leader_2 = "vacant";
