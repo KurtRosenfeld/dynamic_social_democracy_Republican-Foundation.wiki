@@ -12,6 +12,8 @@
 
 ### create Reichsliste and Bürgerliste for local elections
 
+### add some kind of political compass or left right spectrum?
+
 
 ## achievement ideas
 
