@@ -43,6 +43,8 @@
 
 ### Sozialdemokraten (Have very friendly relations with the Nordics)
 
+### Der Kapitän, der jedes Schiff verlässt (Breitscheid leaves the USPD as leader for the SPD, then leaves the SPD as leader for another party)
+
 # gg
 
 
