@@ -39,11 +39,13 @@
 
 ### Die Partei des Marxismus (the KPO has joined into the SPD and the KPD is not represented in the Reichstag)
 
-### Ewige Prinzipien (The SPD has never joined a coalition with the DVP, never agreed to austerity, never tolerated Cuno and never fell below 50% worker support)
+### Ewige Prinzipien (The SPD has never joined a coalition with the DVP, never agreed to austerity, never tolerated Cuno and never fell below 40% worker support)
 
 ### Sozialdemokraten (Have very friendly relations with the Nordics)
 
 ### Der Kapitän, der jedes Schiff verlässt (Breitscheid leaves the USPD as leader for the SPD, then leaves the SPD as leader for another party)
+
+### Der gute Anschluss (Austria joins Germany because of Social Democratic governance)
 
 # gg
 
