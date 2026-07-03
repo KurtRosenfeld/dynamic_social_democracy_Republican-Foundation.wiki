@@ -15,6 +15,7 @@
 ### add some kind of political compass or left right spectrum?
 
 
+
 ## achievement ideas
 
 ### USPD only government
@@ -46,6 +47,8 @@
 ### Der Kapitän, der jedes Schiff verlässt (Breitscheid leaves the USPD as leader for the SPD, then leaves the SPD as leader for another party)
 
 ### Der gute Anschluss (Austria joins Germany because of Social Democratic governance)
+
+### Katholische Dominanz (The Social Catholic Coalition holds at least 25 seats in the Reichsrat)
 
 # gg
 
