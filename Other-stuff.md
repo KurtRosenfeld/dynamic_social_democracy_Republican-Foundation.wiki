@@ -40,7 +40,7 @@
 
 ### Die Partei des Marxismus (the KPO has joined into the SPD and the KPD is not represented in the Reichstag)
 
-### Ewige Prinzipien (The SPD has never joined a coalition with the DVP, never agreed to austerity, never tolerated Cuno and never fell below 40% worker support)
+### Ewige Prinzipien (The SPD has never joined a coalition with the DVP, never agreed to austerity, never tolerated Cuno and never fell below 35% worker support and prevents both Monarchism and Fascism from taking power)
 
 ### Sozialdemokraten (Have very friendly relations with the Nordics)
 
@@ -49,6 +49,8 @@
 ### Der gute Anschluss (Austria joins Germany because of Social Democratic governance)
 
 ### Katholische Dominanz (The Social Catholic Coalition holds at least 25 seats in the Reichsrat)
+
+### Der Sektenführer  (Have divine relations with the USPD while Ledebour is leader)
 
 # gg
 
