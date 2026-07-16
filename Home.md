@@ -15,8 +15,18 @@
 - Reichsexekution (done*ish)
 - Rheinisch Republic
 
+### SPD Internal affaires
+- Leadership Bonusses
+- Programme
+
+### Papen-Göring Coalition
+- if no Hitler
+- Ludendorff NSDAP leader?
+
 ### finish initial maps
 - add tooltip with little information window and state flags
+
+### major spelling and syntax revision
 
 
 # Official Release
@@ -34,7 +44,7 @@
 ### Revolution Content
 - Far-Left-Tab (done)
 - General Strike
-- map of marxist parties
+- map of Marxist parties
 
 ### Reichsrat
 - a majority of seats can be used to veto legislation (done)
