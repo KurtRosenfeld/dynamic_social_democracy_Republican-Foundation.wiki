@@ -1,5 +1,4 @@
-# Steps before proper play testing phase
-
+# Steps before beta release?
 ### create NSFB dynamic
 - unite NSDAP and DVFB
 - tear them apart again
@@ -11,9 +10,9 @@
 
 ### Stresemann Cabinet and 1923 content
 - Hitler-Ludendorff-Putsch
-- German October
+- German October (done)
 - Hyperinflation
-- Reichsexekution
+- Reichsexekution (done*ish)
 - Rheinisch Republic
 
 ### finish initial maps
@@ -33,12 +32,12 @@
 ### political map of Europe
 
 ### Revolution Content
-- Far-Left-Tab
+- Far-Left-Tab (done)
 - General Strike
 - map of marxist parties
 
 ### Reichsrat
-- a majority of seats can be used to veto legislation
+- a majority of seats can be used to veto legislation (done)
 
 ### Music Update
 - more lefty music for left/ united front path
