@@ -22,7 +22,7 @@
 
 ### für Thälmann, Hitler, Papen
 
-### Rosenfeld prussia-leader, Liebknecht chancellor, Ledebour president (Zwischen den Fronten)?
+### Liebknecht prussia-leader, Levi chancellor, Ledebour president (Für LLL!)
 
 ### DNVP coalition in 1923 (Wo ist der Kaiser?)
 
