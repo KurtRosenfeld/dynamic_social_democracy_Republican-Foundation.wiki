@@ -54,6 +54,12 @@
 
 # gg
 
+## This is the new way of displaying a landtag
+
+on-display: {
+  window.ParliamentData.renderParliament('meck_stre', document.getElementById('meck_stre_landtag'));
+}
+
 
 This is the post_event.scene stuff that doesn't work...
 
