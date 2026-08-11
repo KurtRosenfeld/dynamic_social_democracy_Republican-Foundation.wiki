@@ -80,7 +80,7 @@ Q.conservative_media = Math.round((Q.conservative_media/total_media)*100);
 Q.monarchist_media = Math.round((Q.monarchist_media/total_media)*100);
 Q.volkisch_media = Math.round((Q.volkisch_media/total_media)*100);
 
-/ alt
+// alt (ok weird)
 
 Q.anarchist_media = Math.round((Q.anarchist_media) * 10 / 10);
 
@@ -97,6 +97,7 @@ Q.conservative_media = Math.round((Q.conservative_media) * 10 / 10);
 Q.monarchist_media = Math.round((Q.monarchist_media) * 10 / 10);
 
 Q.volkisch_media = Math.round((Q.volkisch_media) * 10 / 10);
+
 
 
 // leader update
