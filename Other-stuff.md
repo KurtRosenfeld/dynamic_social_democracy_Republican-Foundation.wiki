@@ -80,6 +80,25 @@ Q.conservative_media = Math.round((Q.conservative_media/total_media)*100);
 Q.monarchist_media = Math.round((Q.monarchist_media/total_media)*100);
 Q.volkisch_media = Math.round((Q.volkisch_media/total_media)*100);
 
+/ alt
+
+Q.anarchist_media = Math.round((Q.anarchist_media) * 10 / 10);
+
+Q.communist_media = Math.round((Q.communist_media) * 10 / 10);
+
+Q.socialist_media = Math.round((Q.socialist_media) * 10 / 10);
+
+Q.catholic_media = Math.round((Q.catholic_media) * 10 / 10);
+
+Q.liberal_media = Math.round((Q.liberal_media) * 10 / 10);
+
+Q.conservative_media = Math.round((Q.conservative_media) * 10 / 10);
+
+Q.monarchist_media = Math.round((Q.monarchist_media) * 10 / 10);
+
+Q.volkisch_media = Math.round((Q.volkisch_media) * 10 / 10);
+
+
 // leader update
 
 if (Q.spd_party_leader_3 == "vacant" && spd_party_leaders_n >= 3) {
