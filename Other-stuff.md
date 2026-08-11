@@ -18,11 +18,13 @@
 
 ## achievement ideas
 
-### USPD only government
+### Wann wir streiten Seit' and Seit' (The USPD controls every ministerial position)
 
 ### für Thälmann, Hitler, Papen
 
-### Liebknecht prussia-leader, Levi chancellor, Ledebour president (Für LLL!)
+### Für LLL! (Liebknecht prussia-leader, Levi chancellor, Ledebour president)
+
+### Das vierte L (Paul Levi returns to the KPD and becomes party leader)
 
 ### DNVP coalition in 1923 (Wo ist der Kaiser?)
 
@@ -48,9 +50,13 @@
 
 ### Der gute Anschluss (Austria joins Germany because of Social Democratic governance)
 
-### Katholische Dominanz (The Social Catholic Coalition holds at least 25 seats in the Reichsrat)
+### Katholische Dominanz (The Social Catholic Coalition holds at least 35 seats in the Reichsrat and a Social-Catholic Coalition is formed nationally)
 
 ### Der Sektenführer  (Have divine relations with the USPD while Ledebour is leader)
+
+### Arbeiter, Bauern (Form two Social-Agrarian Coalitions while rural antisemitism is non-existant)
+
+
 
 # gg
 
