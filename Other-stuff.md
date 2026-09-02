@@ -56,6 +56,8 @@
 
 ### Arbeiter, Bauern (Form two Social-Agrarian Coalitions while rural antisemitism is non-existant)
 
+### Grüßt euch, Genossen! (Form the RFB, annex the KPD while joining the Comintern, have the left dominant and Ebert expelled instead of leaving on his own) // no way I am ever going to code that
+
 
 
 # gg
