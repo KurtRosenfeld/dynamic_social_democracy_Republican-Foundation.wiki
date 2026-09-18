@@ -62,6 +62,8 @@
 
 ### Waldeck, meine Heimat (The SPD forms a government in Waldeck)
 
+### Die Frau und der Sozialismus (Women's rights are equal in practice [not just in law])
+
 
 # gg
 
