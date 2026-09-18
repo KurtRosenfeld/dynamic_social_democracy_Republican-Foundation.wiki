@@ -34,7 +34,7 @@
 
 ### Schmidt regelt das schon (Robert Schmidt occupies all ministries he can)
 
-### Sozialdemokratie Einheitspartei Deutschlands (The SPD controls every ministry and rules with a majority in every Landtag)
+### Sozialdemokratische Einheitspartei Deutschlands (The SPD controls every ministry and rules with a majority in every Landtag)
 
 ### Diverse Demokratie (a different type of coalition rules in every Land)
 
@@ -63,6 +63,8 @@
 ### Waldeck, meine Heimat (The SPD forms a government in Waldeck)
 
 ### Die Frau und der Sozialismus (Women's rights are equal in practice [not just in law])
+
+### Weimarer Verhältnisse (20 different parties hold seats in the Reichstag, Republican support is below 50%, the SPD has high internal dissent and neutral or worse relations with all other parties)
 
 
 # gg
