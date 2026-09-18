@@ -60,6 +60,7 @@
 
 ### Welfenputsch (the DHP holds more seats in the Reichstag than the DDP)
 
+### Waldeck, meine Heimat (The SPD forms a government in Waldeck)
 
 
 # gg
