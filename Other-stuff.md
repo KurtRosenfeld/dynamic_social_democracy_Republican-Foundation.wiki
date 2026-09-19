@@ -64,7 +64,11 @@
 
 ### Die Frau und der Sozialismus (Women's rights are equal in practice [not just in law])
 
-### Weimarer Verhältnisse (20 different parties hold seats in the Reichstag, Republican support is below 50%, the SPD has high internal dissent and neutral or worse relations with all other parties)
+### Weimarer Verhältnisse (20 different parties hold seats in the Reichstag, Republican support is below 50%, inflation is rampant, the SPD has high internal dissent and cool or worse relations with all other parties)
+
+### Abwarten, Siegen [Do nothing, win] (don't adopt an economic plan, don't increase the police, don't militarize the Reichsbanner and win anyways)
+
+### Paris, meine Liebe (Paul Levi spends 10 years in France)
 
 
 # gg
