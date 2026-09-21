@@ -70,6 +70,8 @@
 
 ### Paris, meine Liebe (Paul Levi spends 10 years in France)
 
+### Die Rote Fahne (The SPD takes part in a Revolution)
+
 
 # gg
 
