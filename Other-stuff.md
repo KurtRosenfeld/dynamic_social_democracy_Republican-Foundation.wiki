@@ -72,6 +72,8 @@
 
 ### Die Rote Fahne (The SPD takes part in a Revolution)
 
+### Der Rote Zar von Preußen (Otto Braun is elected party leader after the reformists have split)
+
 
 # gg
 
