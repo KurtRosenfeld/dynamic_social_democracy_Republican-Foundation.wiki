@@ -72,9 +72,11 @@
 
 ### Die Rote Fahne (The SPD takes part in a Revolution)
 
-### Der Rote Zar von Preußen (Otto Braun is elected party leader after the reformists have split)
+### Der Rote Zar der Partei (Otto Braun is elected party leader after the reformists have split)
 
-### I forgot this one
+### Einigkeit der Sozialdemokraten (The SPD forms a majority government with a left and a right splinter while a social democratic president is in power)
+
+### Blaue Welle (A conventional right wing government rules every state while the SPD is part of a national coalition)
 
 
 # gg
