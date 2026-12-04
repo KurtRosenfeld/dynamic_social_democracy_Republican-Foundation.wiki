@@ -243,54 +243,202 @@ max-visits: 1
 
 
 
-= Test Presidential Election Candidates
+if (Q.interior_minister_party == "SPD") Q.inmi_colour = Q.spd_colour; // I did nothing wrong
+if (Q.interior_minister_party == "KPD") Q.inmi_colour = Q.kpd_colour;
+if (Q.interior_minister_party == "SAPD") Q.inmi_colour = Q.sapd_colour;
+if (Q.interior_minister_party == "SB") Q.inmi_colour = Q.sb_colour;
+if (Q.interior_minister_party == "USPD") Q.inmi_colour = Q.uspd_colour;
+if (Q.interior_minister_party == "ASPD") Q.inmi_colour = Q.aspd_colour;
+if (Q.interior_minister_party == "DDP") Q.inmi_colour = Q.ddp_colour;
+if (Q.interior_minister_party == "LVP") Q.inmi_colour = Q.lvp_colour;
+if (Q.interior_minister_party == "Z") Q.inmi_colour = Q.z_colour;
+if (Q.interior_minister_party == "BVP") Q.inmi_colour = Q.bvp_colour;
+if (Q.interior_minister_party == "DVP") Q.inmi_colour = Q.dvp_colour;
+if (Q.interior_minister_party == "DNVP") Q.inmi_colour = Q.dnvp_colour;
+if (Q.interior_minister_party == "NSDAP") Q.inmi_colour = Q.nsdap_colour;
+if (Q.interior_minister_party == "I") Q.inmi_colour = Q.i_colour;
+if (Q.interior_minister_party == "DVFP") Q.inmi_colour = '#3D3D3D';
+if (Q.interior_minister_party == dbp_name) Q.inmi_colour = '#38C538';
+if (Q.interior_minister_party == "WP") Q.inmi_colour = '#b8996f';
+if (Q.interior_minister_party == "CSVD") Q.inmi_colour = '#b8996f';
+if (Q.interior_minister_party == "CNBL") Q.inmi_colour = '#b8996f';
 
-Text, text, text, whatever
+if (Q.labor_minister_party == "SPD") Q.lami_colour = Q.spd_colour;
+if (Q.labor_minister_party == "KPD") Q.lami_colour = Q.kpd_colour;
+if (Q.labor_minister_party == "SAPD") Q.lami_colour = Q.sapd_colour;
+if (Q.labor_minister_party == "SB") Q.lami_colour = Q.sb_colour;
+if (Q.labor_minister_party == "USPD") Q.lami_colour = Q.uspd_colour;
+if (Q.labor_minister_party == "ASPD") Q.lami_colour = Q.aspd_colour;
+if (Q.labor_minister_party == "DDP") Q.lami_colour = Q.ddp_colour;
+if (Q.labor_minister_party == "LVP") Q.lami_colour = Q.lvp_colour;
+if (Q.labor_minister_party == "Z") Q.lami_colour = Q.z_colour;
+if (Q.labor_minister_party == "BVP") Q.lami_colour = Q.bvp_colour;
+if (Q.labor_minister_party == "DVP") Q.lami_colour = Q.dvp_colour;
+if (Q.labor_minister_party == "DNVP") Q.lami_colour = Q.dnvp_colour;
+if (Q.labor_minister_party == "NSDAP") Q.lami_colour = Q.nsdap_colour;
+if (Q.labor_minister_party == "I") Q.lami_colour = Q.i_colour;
+if (Q.labor_minister_party == "DVFP") Q.lami_colour = '#3D3D3D';
+if (Q.labor_minister_party == dbp_name) Q.lami_colour = '#38C538';
+if (Q.labor_minister_party == "WP") Q.lami_colour = '#b8996f';
+if (Q.labor_minister_party == "CSVD") Q.lami_colour = '#b8996f';
+if (Q.labor_minister_party == "CNBL") Q.lami_colour = '#b8996f';
 
-- @dpp_offer_1925
-- @kpd_maintains_agreement
-- @kpd_says_fuck_you
+if (Q.justice_minister_party == "SPD") Q.jumi_colour = Q.spd_colour;
+if (Q.justice_minister_party == "KPD") Q.jumi_colour = Q.kpd_colour;
+if (Q.justice_minister_party == "SAPD") Q.jumi_colour = Q.sapd_colour;
+if (Q.justice_minister_party == "SB") Q.jumi_colour = Q.sb_colour;
+if (Q.justice_minister_party == "USPD") Q.jumi_colour = Q.uspd_colour;
+if (Q.justice_minister_party == "ASPD") Q.jumi_colour = Q.aspd_colour;
+if (Q.justice_minister_party == "DDP") Q.jumi_colour = Q.ddp_colour;
+if (Q.justice_minister_party == "LVP") Q.jumi_colour = Q.lvp_colour;
+if (Q.justice_minister_party == "Z") Q.jumi_colour = Q.z_colour;
+if (Q.justice_minister_party == "BVP") Q.jumi_colour = Q.bvp_colour;
+if (Q.justice_minister_party == "DVP") Q.jumi_colour = Q.dvp_colour;
+if (Q.justice_minister_party == "DNVP") Q.jumi_colour = Q.dnvp_colour;
+if (Q.justice_minister_party == "NSDAP") Q.jumi_colour = Q.nsdap_colour;
+if (Q.justice_minister_party == "I") Q.jumi_colour = Q.i_colour;
+if (Q.justice_minister_party == "DVFP") Q.jumi_colour = '#3D3D3D';
+if (Q.justice_minister_party == dbp_name) Q.jumi_colour = '#38C538';
+if (Q.justice_minister_party == "WP") Q.jumi_colour = '#b8996f';
+if (Q.justice_minister_party == "CSVD") Q.jumi_colour = '#b8996f';
+if (Q.justice_minister_party == "CNBL") Q.jumi_colour = '#b8996f';
 
+if (Q.foreign_minister_party == "SPD") Q.fomi_colour = Q.spd_colour;
+if (Q.foreign_minister_party == "KPD") Q.fomi_colour = Q.kpd_colour;
+if (Q.foreign_minister_party == "SAPD") Q.fomi_colour = Q.sapd_colour;
+if (Q.foreign_minister_party == "SB") Q.fomi_colour = Q.sb_colour;
+if (Q.foreign_minister_party == "USPD") Q.fomi_colour = Q.uspd_colour;
+if (Q.foreign_minister_party == "ASPD") Q.fomi_colour = Q.aspd_colour;
+if (Q.foreign_minister_party == "DDP") Q.fomi_colour = Q.ddp_colour;
+if (Q.foreign_minister_party == "LVP") Q.fomi_colour = Q.lvp_colour;
+if (Q.foreign_minister_party == "Z") Q.fomi_colour = Q.z_colour;
+if (Q.foreign_minister_party == "BVP") Q.fomi_colour = Q.bvp_colour;
+if (Q.foreign_minister_party == "DVP") Q.fomi_colour = Q.dvp_colour;
+if (Q.foreign_minister_party == "DNVP") Q.fomi_colour = Q.dnvp_colour;
+if (Q.foreign_minister_party == "NSDAP") Q.fomi_colour = Q.nsdap_colour;
+if (Q.foreign_minister_party == "I") Q.fomi_colour = Q.i_colour;
+if (Q.foreign_minister_party == "DVFP") Q.fomi_colour = '#3D3D3D';
+if (Q.foreign_minister_party == dbp_name) Q.fomi_colour = '#38C538';
+if (Q.foreign_minister_party == "WP") Q.fomi_colour = '#b8996f';
+if (Q.foreign_minister_party == "CSVD") Q.fomi_colour = '#b8996f';
+if (Q.foreign_minister_party == "CNBL") Q.fomi_colour = '#b8996f';
 
-@dpp_offer_1925
-view-if: ddp_relation >= 25
-title: The <span style="color: [+ ddp_colour +];">**DDP**</span> proposes a united WEIMAR candidate.
-subtitle: They think we should focus the republican vote in one candidate from the start.
+if (Q.finance_minister_party == "SPD") Q.fimi_colour = Q.spd_colour;
+if (Q.finance_minister_party == "KPD") Q.fimi_colour = Q.kpd_colour;
+if (Q.finance_minister_party == "SAPD") Q.fimi_colour = Q.sapd_colour;
+if (Q.finance_minister_party == "SB") Q.fimi_colour = Q.sb_colour;
+if (Q.finance_minister_party == "USPD") Q.fimi_colour = Q.uspd_colour;
+if (Q.finance_minister_party == "ASPD") Q.fimi_colour = Q.aspd_colour;
+if (Q.finance_minister_party == "DDP") Q.fimi_colour = Q.ddp_colour;
+if (Q.finance_minister_party == "LVP") Q.fimi_colour = Q.lvp_colour;
+if (Q.finance_minister_party == "Z") Q.fimi_colour = Q.z_colour;
+if (Q.finance_minister_party == "BVP") Q.fimi_colour = Q.bvp_colour;
+if (Q.finance_minister_party == "DVP") Q.fimi_colour = Q.dvp_colour;
+if (Q.finance_minister_party == "DNVP") Q.fimi_colour = Q.dnvp_colour;
+if (Q.finance_minister_party == "NSDAP") Q.fimi_colour = Q.nsdap_colour;
+if (Q.finance_minister_party == "I") Q.fimi_colour = Q.i_colour;
+if (Q.finance_minister_party == "DVFP") Q.fimi_colour = '#3D3D3D';
+if (Q.finance_minister_party == dbp_name) Q.fimi_colour = '#38C538';
+if (Q.finance_minister_party == "WP") Q.fimi_colour = '#b8996f';
+if (Q.finance_minister_party == "CSVD") Q.fimi_colour = '#b8996f';
+if (Q.finance_minister_party == "CNBL") Q.fimi_colour = '#b8996f';
 
-The <span style="color: [+ ddp_colour +];">**DDP**</span> proposes the independent politician Walter Simons as a candidate for the Weimar Coalition. They have previously tried to rally the bourgeois parties behind him which didn't get much attention from other parties.
+if (Q.economic_minister_party == "SPD") Q.ecmi_colour = Q.spd_colour;
+if (Q.economic_minister_party == "KPD") Q.ecmi_colour = Q.kpd_colour;
+if (Q.economic_minister_party == "SAPD") Q.ecmi_colour = Q.sapd_colour;
+if (Q.economic_minister_party == "SB") Q.ecmi_colour = Q.sb_colour;
+if (Q.economic_minister_party == "USPD") Q.ecmi_colour = Q.uspd_colour;
+if (Q.economic_minister_party == "ASPD") Q.ecmi_colour = Q.aspd_colour;
+if (Q.economic_minister_party == "DDP") Q.ecmi_colour = Q.ddp_colour;
+if (Q.economic_minister_party == "LVP") Q.ecmi_colour = Q.lvp_colour;
+if (Q.economic_minister_party == "Z") Q.ecmi_colour = Q.z_colour;
+if (Q.economic_minister_party == "BVP") Q.ecmi_colour = Q.bvp_colour;
+if (Q.economic_minister_party == "DVP") Q.ecmi_colour = Q.dvp_colour;
+if (Q.economic_minister_party == "DNVP") Q.ecmi_colour = Q.dnvp_colour;
+if (Q.economic_minister_party == "NSDAP") Q.ecmi_colour = Q.nsdap_colour;
+if (Q.economic_minister_party == "I") Q.ecmi_colour = Q.i_colour;
+if (Q.economic_minister_party == "DVFP") Q.ecmi_colour = '#3D3D3D';
+if (Q.economic_minister_party == dbp_name) Q.ecmi_colour = '#38C538';
+if (Q.economic_minister_party == "WP") Q.ecmi_colour = '#b8996f';
+if (Q.economic_minister_party == "CSVD") Q.ecmi_colour = '#b8996f';
+if (Q.economic_minister_party == "CNBL") Q.ecmi_colour = '#b8996f';
 
-- @wow_literally_soooo_cool
-- @the_ddp_was_so_dumb_really
+if (Q.agriculture_minister_party == "SPD") Q.agmi_colour = Q.spd_colour;
+if (Q.agriculture_minister_party == "KPD") Q.agmi_colour = Q.kpd_colour;
+if (Q.agriculture_minister_party == "SAPD") Q.agmi_colour = Q.sapd_colour;
+if (Q.agriculture_minister_party == "SB") Q.agmi_colour = Q.sb_colour;
+if (Q.agriculture_minister_party == "USPD") Q.agmi_colour = Q.uspd_colour;
+if (Q.agriculture_minister_party == "ASPD") Q.agmi_colour = Q.aspd_colour;
+if (Q.agriculture_minister_party == "DDP") Q.agmi_colour = Q.ddp_colour;
+if (Q.agriculture_minister_party == "LVP") Q.agmi_colour = Q.lvp_colour;
+if (Q.agriculture_minister_party == "Z") Q.agmi_colour = Q.z_colour;
+if (Q.agriculture_minister_party == "BVP") Q.agmi_colour = Q.bvp_colour;
+if (Q.agriculture_minister_party == "DVP") Q.agmi_colour = Q.dvp_colour;
+if (Q.agriculture_minister_party == "DNVP") Q.agmi_colour = Q.dnvp_colour;
+if (Q.agriculture_minister_party == "NSDAP") Q.agmi_colour = Q.nsdap_colour;
+if (Q.agriculture_minister_party == "I") Q.agmi_colour = Q.i_colour;
+if (Q.agriculture_minister_party == "DVFP") Q.agmi_colour = '#3D3D3D';
+if (Q.agriculture_minister_party == dbp_name) Q.agmi_colour = '#38C538';
+if (Q.agriculture_minister_party == "WP") Q.agmi_colour = '#b8996f';
+if (Q.agriculture_minister_party == "CSVD") Q.agmi_colour = '#b8996f';
+if (Q.agriculture_minister_party == "CNBL") Q.agmi_colour = '#b8996f';
 
+if (Q.reichswehr_minister_party == "SPD") Q.remi_colour = Q.spd_colour;
+if (Q.reichswehr_minister_party == "KPD") Q.remi_colour = Q.kpd_colour;
+if (Q.reichswehr_minister_party == "SAPD") Q.remi_colour = Q.sapd_colour;
+if (Q.reichswehr_minister_party == "SB") Q.remi_colour = Q.sb_colour;
+if (Q.reichswehr_minister_party == "USPD") Q.remi_colour = Q.uspd_colour;
+if (Q.reichswehr_minister_party == "ASPD") Q.remi_colour = Q.aspd_colour;
+if (Q.reichswehr_minister_party == "DDP") Q.remi_colour = Q.ddp_colour;
+if (Q.reichswehr_minister_party == "LVP") Q.remi_colour = Q.lvp_colour;
+if (Q.reichswehr_minister_party == "Z") Q.remi_colour = Q.z_colour;
+if (Q.reichswehr_minister_party == "BVP") Q.remi_colour = Q.bvp_colour;
+if (Q.reichswehr_minister_party == "DVP") Q.remi_colour = Q.dvp_colour;
+if (Q.reichswehr_minister_party == "DNVP") Q.remi_colour = Q.dnvp_colour;
+if (Q.reichswehr_minister_party == "NSDAP") Q.remi_colour = Q.nsdap_colour;
+if (Q.reichswehr_minister_party == "I") Q.remi_colour = Q.i_colour;
+if (Q.reichswehr_minister_party == "DVFP") Q.remi_colour = '#3D3D3D';
+if (Q.reichswehr_minister_party == dbp_name) Q.remi_colour = '#38C538';
+if (Q.reichswehr_minister_party == "WP") Q.remi_colour = '#b8996f';
+if (Q.reichswehr_minister_party == "CSVD") Q.remi_colour = '#b8996f';
+if (Q.reichswehr_minister_party == "CNBL") Q.remi_colour = '#b8996f';
 
-@wow_literally_soooo_cool
-title: We will support Simon.
-subtitle: The <span style="color: [+ z_colour +];">**Centrists**</span> prefer running their own candidate. This decision is unpopular within our party.
-on-arrival: spd_support_simon
+if (Q.postal_minister_party == "SPD") Q.pomi_colour = Q.spd_colour;
+if (Q.postal_minister_party == "KPD") Q.pomi_colour = Q.kpd_colour;
+if (Q.postal_minister_party == "SAPD") Q.pomi_colour = Q.sapd_colour;
+if (Q.postal_minister_party == "SB") Q.pomi_colour = Q.sb_colour;
+if (Q.postal_minister_party == "USPD") Q.pomi_colour = Q.uspd_colour;
+if (Q.postal_minister_party == "ASPD") Q.pomi_colour = Q.aspd_colour;
+if (Q.postal_minister_party == "DDP") Q.pomi_colour = Q.ddp_colour;
+if (Q.postal_minister_party == "LVP") Q.pomi_colour = Q.lvp_colour;
+if (Q.postal_minister_party == "Z") Q.pomi_colour = Q.z_colour;
+if (Q.postal_minister_party == "BVP") Q.pomi_colour = Q.bvp_colour;
+if (Q.postal_minister_party == "DVP") Q.pomi_colour = Q.dvp_colour;
+if (Q.postal_minister_party == "DNVP") Q.pomi_colour = Q.dnvp_colour;
+if (Q.postal_minister_party == "NSDAP") Q.pomi_colour = Q.nsdap_colour;
+if (Q.postal_minister_party == "I") Q.pomi_colour = Q.i_colour;
+if (Q.postal_minister_party == "DVFP") Q.pomi_colour = '#3D3D3D';
+if (Q.postal_minister_party == dbp_name) Q.pomi_colour = '#38C538';
+if (Q.postal_minister_party == "WP") Q.pomi_colour = '#b8996f';
+if (Q.postal_minister_party == "CSVD") Q.pomi_colour = '#b8996f';
+if (Q.postal_minister_party == "CNBL") Q.pomi_colour = '#b8996f';
 
-
-@the_ddp_was_so_dumb_really
-title: We won't support Simon.
-
-
-@kpd_maintains_agreement
-title: The <span style="color: [+ kpd_colour +];">**KPD**</span> will support a candidate of the United Left
-view-if: kpd_unity_support == 1 and kpd_relation >= 45
-
-
-@kpd_says_fuck_you
-title: The <span style="color: [+ kpd_colour +];">**KPD**</span> withdraws support for united action with us.
-view-if: kpd_unity_support == 1 and kpd_relation < 45
-on-arrival: kpd_unity_support = 0
-
-Even though the <span style="color: [+ kpd_colour +];">**KPD**</span> has pledged support to a candidate uniting the worker's parties, our relations have suffered too much since the agreement was reached. Ernst Thälmann will run.
-
-
-- @view_candidates_1: View the running candidates.
-
-@view_candidates_1
-
-- @reichsblock
-
-
-@reichsblock
+if (Q.transport_minister_party == "SPD") Q.trmi_colour = Q.spd_colour;
+if (Q.transport_minister_party == "KPD") Q.trmi_colour = Q.kpd_colour;
+if (Q.transport_minister_party == "SAPD") Q.trmi_colour = Q.sapd_colour;
+if (Q.transport_minister_party == "SB") Q.trmi_colour = Q.sb_colour;
+if (Q.transport_minister_party == "USPD") Q.trmi_colour = Q.uspd_colour;
+if (Q.transport_minister_party == "ASPD") Q.trmi_colour = Q.aspd_colour;
+if (Q.transport_minister_party == "DDP") Q.trmi_colour = Q.ddp_colour;
+if (Q.transport_minister_party == "LVP") Q.trmi_colour = Q.lvp_colour;
+if (Q.transport_minister_party == "Z") Q.trmi_colour = Q.z_colour;
+if (Q.transport_minister_party == "BVP") Q.trmi_colour = Q.bvp_colour;
+if (Q.transport_minister_party == "DVP") Q.trmi_colour = Q.dvp_colour;
+if (Q.transport_minister_party == "DNVP") Q.trmi_colour = Q.dnvp_colour;
+if (Q.transport_minister_party == "NSDAP") Q.trmi_colour = Q.nsdap_colour;
+if (Q.transport_minister_party == "I") Q.trmi_colour = Q.i_colour;
+if (Q.transport_minister_party == "DVFP") Q.trmi_colour = '#3D3D3D';
+if (Q.transport_minister_party == dbp_name) Q.trmi_colour = '#38C538';
+if (Q.transport_minister_party == "WP") Q.trmi_colour = '#b8996f';
+if (Q.transport_minister_party == "CSVD") Q.trmi_colour = '#b8996f';
+if (Q.transport_minister_party == "CNBL") Q.trmi_colour = '#b8996f';
